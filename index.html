@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>Lorem Ipsum generator</header>
+    <br>
+    <section class="generator">
+        <div class="text-par">
+            <p class="par-head">Paragraphs</p>
+            <input class="Paragraphs" min="1" max="10" type="range">
+            <p class="par-number"></p>
+        </div>
+        <div>
+            <p class="par-head">Words per paragraph</p>
+            <input type="range" max="20" min="0" class="words-per">
+            <p class="words-number"></p>
+        </div>
+        <div style="text-align: left; display: flex ;flex-direction: column;">
+            <p style="font-weight: bold; font-size: large; font-family: sans-serif;">Tag</p>
+            <button style="width:50rem; text-align: left; font-size: large; padding-top:1rem; padding-bottom: 1rem; border-radius:10%; border: none;"> < p ></button>
+        </div>
+        <div style="text-align: left; display: flex ;flex-direction: column;">
+            <p style="font-weight: bold; font-size: large; font-family: sans-serif;">Include HTML</p>
+            <button style="width:50rem; text-align: left; font-size: large; padding-top:1rem; padding-bottom: 1rem; border-radius:10%; border: none;"> Yes</button>
+        </div>
+        <br>
+        <button class="generator-button">Generate Lorem Ipsum</button>
+        <br>
+        <div class="generation-result" placeholder="Write"></div>
+    </section>
+    <script src="generator.js"></script>
+</body>
+</html>
